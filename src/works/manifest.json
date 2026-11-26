@@ -1,0 +1,983 @@
+{
+ "works/3d-design/Bottle/1.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Bottle/1.webp"
+ },
+ "works/3d-design/Bottle/2.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Bottle/2.webp"
+ },
+ "works/3d-design/Bottle/3.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Bottle/3.webp"
+ },
+ "works/3d-design/Bottle/4.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Bottle/4.webp"
+ },
+ "works/3d-design/Bottle/5.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Bottle/5.webp"
+ },
+ "works/3d-design/Bottle/6.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Bottle/6.webp"
+ },
+ "works/3d-design/Chain/1.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Chain/1.webp",
+  "f": "works/_f/3d-design/Chain/1.webp"
+ },
+ "works/3d-design/Chain/2.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Chain/2.webp"
+ },
+ "works/3d-design/Copper rotater/1.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Copper rotater/1.webp",
+  "f": "works/_f/3d-design/Copper rotater/1.webp"
+ },
+ "works/3d-design/Copper rotater/2.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Copper rotater/2.webp",
+  "f": "works/_f/3d-design/Copper rotater/2.webp"
+ },
+ "works/3d-design/House/1.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/House/1.webp"
+ },
+ "works/3d-design/House/2.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/House/2.webp"
+ },
+ "works/3d-design/House/3.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/House/3.webp"
+ },
+ "works/3d-design/House/4.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/House/4.webp"
+ },
+ "works/3d-design/Lip stick/1.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Lip stick/1.webp"
+ },
+ "works/3d-design/Lip stick/2.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Lip stick/2.webp"
+ },
+ "works/3d-design/Nut and Bolt/1.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Nut and Bolt/1.webp"
+ },
+ "works/3d-design/Nut and Bolt/2.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Nut and Bolt/2.webp"
+ },
+ "works/3d-design/Nut and Bolt/3.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Nut and Bolt/3.webp"
+ },
+ "works/3d-design/Nut and Bolt/4.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Nut and Bolt/4.webp"
+ },
+ "works/3d-design/Orange container/1.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Orange container/1.webp"
+ },
+ "works/3d-design/Orange container/2.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Orange container/2.webp"
+ },
+ "works/3d-design/Orange container/3.png": {
+  "r": 1,
+  "t": "works/_t/3d-design/Orange container/3.webp",
+  "f": "works/_f/3d-design/Orange container/3.webp"
+ },
+ "works/3d-design/Orange container/4.png": {
+  "r": 1,
+  "t": "works/_t/3d-design/Orange container/4.webp",
+  "f": "works/_f/3d-design/Orange container/4.webp"
+ },
+ "works/3d-design/Orange container/5.png": {
+  "r": 1,
+  "t": "works/_t/3d-design/Orange container/5.webp",
+  "f": "works/_f/3d-design/Orange container/5.webp"
+ },
+ "works/3d-design/Orange container/6.png": {
+  "r": 1,
+  "t": "works/_t/3d-design/Orange container/6.webp",
+  "f": "works/_f/3d-design/Orange container/6.webp"
+ },
+ "works/3d-design/Pen drive/1.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Pen drive/1.webp"
+ },
+ "works/3d-design/Pen drive/2.jpg": {
+  "r": 1,
+  "t": "works/_t/3d-design/Pen drive/2.webp"
+ },
+ "works/embed-thumbs/1.png": {
+  "r": 1.8271,
+  "t": "works/_t/embed-thumbs/1.webp",
+  "f": "works/_f/embed-thumbs/1.webp"
+ },
+ "works/embed-thumbs/2.png": {
+  "r": 1.8557,
+  "t": "works/_t/embed-thumbs/2.webp",
+  "f": "works/_f/embed-thumbs/2.webp"
+ },
+ "works/embed-thumbs/3.png": {
+  "r": 1.8339,
+  "t": "works/_t/embed-thumbs/3.webp",
+  "f": "works/_f/embed-thumbs/3.webp"
+ },
+ "works/embed-thumbs/4.png": {
+  "r": 1.832,
+  "t": "works/_t/embed-thumbs/4.webp",
+  "f": "works/_f/embed-thumbs/4.webp"
+ },
+ "works/embed-thumbs/5.png": {
+  "r": 2.0245,
+  "t": "works/_t/embed-thumbs/5.webp",
+  "f": "works/_f/embed-thumbs/5.webp"
+ },
+ "works/embed-thumbs/6.png": {
+  "r": 1.8623,
+  "t": "works/_t/embed-thumbs/6.webp",
+  "f": "works/_f/embed-thumbs/6.webp"
+ },
+ "works/graphic-design/1_ks/1.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/1_ks/1.webp",
+  "f": "works/_f/graphic-design/1_ks/1.webp"
+ },
+ "works/graphic-design/1_ks/2.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/1_ks/2.webp",
+  "f": "works/_f/graphic-design/1_ks/2.webp"
+ },
+ "works/graphic-design/1_ks/3.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/1_ks/3.webp",
+  "f": "works/_f/graphic-design/1_ks/3.webp"
+ },
+ "works/graphic-design/10_Sikhara/1.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/10_Sikhara/1.webp",
+  "f": "works/_f/graphic-design/10_Sikhara/1.webp"
+ },
+ "works/graphic-design/10_Sikhara/2.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/10_Sikhara/2.webp",
+  "f": "works/_f/graphic-design/10_Sikhara/2.webp"
+ },
+ "works/graphic-design/10_Sikhara/3.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/10_Sikhara/3.webp",
+  "f": "works/_f/graphic-design/10_Sikhara/3.webp"
+ },
+ "works/graphic-design/11_hf/1.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/11_hf/1.webp",
+  "f": "works/_f/graphic-design/11_hf/1.webp"
+ },
+ "works/graphic-design/11_hf/2.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/11_hf/2.webp",
+  "f": "works/_f/graphic-design/11_hf/2.webp"
+ },
+ "works/graphic-design/12_tg/1.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/12_tg/1.webp",
+  "f": "works/_f/graphic-design/12_tg/1.webp"
+ },
+ "works/graphic-design/12_tg/2.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/12_tg/2.webp",
+  "f": "works/_f/graphic-design/12_tg/2.webp"
+ },
+ "works/graphic-design/13_Personal/1.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/13_Personal/1.webp",
+  "f": "works/_f/graphic-design/13_Personal/1.webp"
+ },
+ "works/graphic-design/13_Personal/2.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/13_Personal/2.webp",
+  "f": "works/_f/graphic-design/13_Personal/2.webp"
+ },
+ "works/graphic-design/13_Personal/4.jpg": {
+  "r": 2.6298,
+  "t": "works/_t/graphic-design/13_Personal/4.webp",
+  "f": "works/_f/graphic-design/13_Personal/4.webp"
+ },
+ "works/graphic-design/13_Personal/5.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/13_Personal/5.webp",
+  "f": "works/_f/graphic-design/13_Personal/5.webp"
+ },
+ "works/graphic-design/13_Personal/6.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/13_Personal/6.webp",
+  "f": "works/_f/graphic-design/13_Personal/6.webp"
+ },
+ "works/graphic-design/13_Personal/7.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/13_Personal/7.webp",
+  "f": "works/_f/graphic-design/13_Personal/7.webp"
+ },
+ "works/graphic-design/14_yt/1.jpg": {
+  "r": 1.7778,
+  "t": "works/_t/graphic-design/14_yt/1.webp",
+  "f": "works/_f/graphic-design/14_yt/1.webp"
+ },
+ "works/graphic-design/14_yt/2.jpg": {
+  "r": 1.7778,
+  "t": "works/_t/graphic-design/14_yt/2.webp",
+  "f": "works/_f/graphic-design/14_yt/2.webp"
+ },
+ "works/graphic-design/14_yt/3.jpg": {
+  "r": 1.7778,
+  "t": "works/_t/graphic-design/14_yt/3.webp",
+  "f": "works/_f/graphic-design/14_yt/3.webp"
+ },
+ "works/graphic-design/14_yt/4.jpg": {
+  "r": 1.7778,
+  "t": "works/_t/graphic-design/14_yt/4.webp",
+  "f": "works/_f/graphic-design/14_yt/4.webp"
+ },
+ "works/graphic-design/15_Package/1.jpg": {
+  "r": 1.4585,
+  "t": "works/_t/graphic-design/15_Package/1.webp"
+ },
+ "works/graphic-design/15_Package/2.jpg": {
+  "r": 1.3371,
+  "t": "works/_t/graphic-design/15_Package/2.webp",
+  "f": "works/_f/graphic-design/15_Package/2.webp"
+ },
+ "works/graphic-design/15_Package/3.jpg": {
+  "r": 0.8,
+  "t": "works/_t/graphic-design/15_Package/3.webp",
+  "f": "works/_f/graphic-design/15_Package/3.webp"
+ },
+ "works/graphic-design/15_Package/4.jpg": {
+  "r": 1.5129,
+  "t": "works/_t/graphic-design/15_Package/4.webp",
+  "f": "works/_f/graphic-design/15_Package/4.webp"
+ },
+ "works/graphic-design/15_Package/5.jpg": {
+  "r": 0.8001,
+  "t": "works/_t/graphic-design/15_Package/5.webp",
+  "f": "works/_f/graphic-design/15_Package/5.webp"
+ },
+ "works/graphic-design/17_Brochure/1.jpg": {
+  "r": 1.5,
+  "t": "works/_t/graphic-design/17_Brochure/1.webp",
+  "f": "works/_f/graphic-design/17_Brochure/1.webp"
+ },
+ "works/graphic-design/17_Brochure/2.jpg": {
+  "r": 1.6,
+  "t": "works/_t/graphic-design/17_Brochure/2.webp",
+  "f": "works/_f/graphic-design/17_Brochure/2.webp"
+ },
+ "works/graphic-design/17_Brochure/3.jpg": {
+  "r": 1.6,
+  "t": "works/_t/graphic-design/17_Brochure/3.webp",
+  "f": "works/_f/graphic-design/17_Brochure/3.webp"
+ },
+ "works/graphic-design/17_Brochure/4.jpg": {
+  "r": 1.5,
+  "t": "works/_t/graphic-design/17_Brochure/4.webp",
+  "f": "works/_f/graphic-design/17_Brochure/4.webp"
+ },
+ "works/graphic-design/2_Illustrations/1.jpg": {
+  "r": 1.6958,
+  "t": "works/_t/graphic-design/2_Illustrations/1.webp",
+  "f": "works/_f/graphic-design/2_Illustrations/1.webp"
+ },
+ "works/graphic-design/2_Illustrations/2.jpg": {
+  "r": 1.3998,
+  "t": "works/_t/graphic-design/2_Illustrations/2.webp",
+  "f": "works/_f/graphic-design/2_Illustrations/2.webp"
+ },
+ "works/graphic-design/2_Illustrations/3.jpg": {
+  "r": 1.6667,
+  "t": "works/_t/graphic-design/2_Illustrations/3.webp",
+  "f": "works/_f/graphic-design/2_Illustrations/3.webp"
+ },
+ "works/graphic-design/3_km/1.jpg": {
+  "r": 0.2426,
+  "t": "works/_t/graphic-design/3_km/1.webp",
+  "f": "works/_f/graphic-design/3_km/1.webp"
+ },
+ "works/graphic-design/3_km/2.jpg": {
+  "r": 0.5625,
+  "t": "works/_t/graphic-design/3_km/2.webp",
+  "f": "works/_f/graphic-design/3_km/2.webp"
+ },
+ "works/graphic-design/3_km/3.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/3_km/3.webp",
+  "f": "works/_f/graphic-design/3_km/3.webp"
+ },
+ "works/graphic-design/3_km/4.jpg": {
+  "r": 2.3076,
+  "t": "works/_t/graphic-design/3_km/4.webp",
+  "f": "works/_f/graphic-design/3_km/4.webp"
+ },
+ "works/graphic-design/3_km/5.jpg": {
+  "r": 0.5624,
+  "t": "works/_t/graphic-design/3_km/5.webp",
+  "f": "works/_f/graphic-design/3_km/5.webp"
+ },
+ "works/graphic-design/4_Procal/01.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/01.webp",
+  "f": "works/_f/graphic-design/4_Procal/01.webp"
+ },
+ "works/graphic-design/4_Procal/02.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/02.webp",
+  "f": "works/_f/graphic-design/4_Procal/02.webp"
+ },
+ "works/graphic-design/4_Procal/03.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/03.webp",
+  "f": "works/_f/graphic-design/4_Procal/03.webp"
+ },
+ "works/graphic-design/4_Procal/04.jpg": {
+  "r": 1.0003,
+  "t": "works/_t/graphic-design/4_Procal/04.webp",
+  "f": "works/_f/graphic-design/4_Procal/04.webp"
+ },
+ "works/graphic-design/4_Procal/05.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/05.webp",
+  "f": "works/_f/graphic-design/4_Procal/05.webp"
+ },
+ "works/graphic-design/4_Procal/06.jpg": {
+  "r": 1.0003,
+  "t": "works/_t/graphic-design/4_Procal/06.webp",
+  "f": "works/_f/graphic-design/4_Procal/06.webp"
+ },
+ "works/graphic-design/4_Procal/07.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/07.webp",
+  "f": "works/_f/graphic-design/4_Procal/07.webp"
+ },
+ "works/graphic-design/4_Procal/08.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/08.webp",
+  "f": "works/_f/graphic-design/4_Procal/08.webp"
+ },
+ "works/graphic-design/4_Procal/09.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/09.webp",
+  "f": "works/_f/graphic-design/4_Procal/09.webp"
+ },
+ "works/graphic-design/4_Procal/10.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/10.webp",
+  "f": "works/_f/graphic-design/4_Procal/10.webp"
+ },
+ "works/graphic-design/4_Procal/11.jpg": {
+  "r": 1.0003,
+  "t": "works/_t/graphic-design/4_Procal/11.webp",
+  "f": "works/_f/graphic-design/4_Procal/11.webp"
+ },
+ "works/graphic-design/4_Procal/12.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/12.webp",
+  "f": "works/_f/graphic-design/4_Procal/12.webp"
+ },
+ "works/graphic-design/4_Procal/13.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/13.webp"
+ },
+ "works/graphic-design/4_Procal/14.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/14.webp"
+ },
+ "works/graphic-design/4_Procal/15.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/15.webp",
+  "f": "works/_f/graphic-design/4_Procal/15.webp"
+ },
+ "works/graphic-design/4_Procal/16.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/16.webp",
+  "f": "works/_f/graphic-design/4_Procal/16.webp"
+ },
+ "works/graphic-design/4_Procal/17.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/17.webp",
+  "f": "works/_f/graphic-design/4_Procal/17.webp"
+ },
+ "works/graphic-design/4_Procal/18.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/18.webp",
+  "f": "works/_f/graphic-design/4_Procal/18.webp"
+ },
+ "works/graphic-design/4_Procal/19.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/19.webp",
+  "f": "works/_f/graphic-design/4_Procal/19.webp"
+ },
+ "works/graphic-design/4_Procal/20.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/4_Procal/20.webp",
+  "f": "works/_f/graphic-design/4_Procal/20.webp"
+ },
+ "works/graphic-design/4_Procal/21.jpg": {
+  "r": 1.0003,
+  "t": "works/_t/graphic-design/4_Procal/21.webp",
+  "f": "works/_f/graphic-design/4_Procal/21.webp"
+ },
+ "works/graphic-design/5_pp/01.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/5_pp/01.webp",
+  "f": "works/_f/graphic-design/5_pp/01.webp"
+ },
+ "works/graphic-design/5_pp/02.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/5_pp/02.webp",
+  "f": "works/_f/graphic-design/5_pp/02.webp"
+ },
+ "works/graphic-design/5_pp/03.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/5_pp/03.webp",
+  "f": "works/_f/graphic-design/5_pp/03.webp"
+ },
+ "works/graphic-design/5_pp/04.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/5_pp/04.webp",
+  "f": "works/_f/graphic-design/5_pp/04.webp"
+ },
+ "works/graphic-design/5_pp/05.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/5_pp/05.webp",
+  "f": "works/_f/graphic-design/5_pp/05.webp"
+ },
+ "works/graphic-design/5_pp/06.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/5_pp/06.webp",
+  "f": "works/_f/graphic-design/5_pp/06.webp"
+ },
+ "works/graphic-design/5_pp/07.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/5_pp/07.webp",
+  "f": "works/_f/graphic-design/5_pp/07.webp"
+ },
+ "works/graphic-design/5_pp/08.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/5_pp/08.webp",
+  "f": "works/_f/graphic-design/5_pp/08.webp"
+ },
+ "works/graphic-design/5_pp/09.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/5_pp/09.webp"
+ },
+ "works/graphic-design/5_pp/10.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/5_pp/10.webp",
+  "f": "works/_f/graphic-design/5_pp/10.webp"
+ },
+ "works/graphic-design/5_pp/11.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/5_pp/11.webp",
+  "f": "works/_f/graphic-design/5_pp/11.webp"
+ },
+ "works/graphic-design/5_pp/12.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/5_pp/12.webp",
+  "f": "works/_f/graphic-design/5_pp/12.webp"
+ },
+ "works/graphic-design/5_pp/13.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/5_pp/13.webp"
+ },
+ "works/graphic-design/5_pp/14.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/5_pp/14.webp",
+  "f": "works/_f/graphic-design/5_pp/14.webp"
+ },
+ "works/graphic-design/6_NIFD/1.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/6_NIFD/1.webp",
+  "f": "works/_f/graphic-design/6_NIFD/1.webp"
+ },
+ "works/graphic-design/6_NIFD/2.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/6_NIFD/2.webp",
+  "f": "works/_f/graphic-design/6_NIFD/2.webp"
+ },
+ "works/graphic-design/6_NIFD/3.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/6_NIFD/3.webp",
+  "f": "works/_f/graphic-design/6_NIFD/3.webp"
+ },
+ "works/graphic-design/6_NIFD/4.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/6_NIFD/4.webp",
+  "f": "works/_f/graphic-design/6_NIFD/4.webp"
+ },
+ "works/graphic-design/6_NIFD/5.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/6_NIFD/5.webp",
+  "f": "works/_f/graphic-design/6_NIFD/5.webp"
+ },
+ "works/graphic-design/7_Keiona/1.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/7_Keiona/1.webp",
+  "f": "works/_f/graphic-design/7_Keiona/1.webp"
+ },
+ "works/graphic-design/7_Keiona/2.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/7_Keiona/2.webp"
+ },
+ "works/graphic-design/7_Keiona/3.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/7_Keiona/3.webp",
+  "f": "works/_f/graphic-design/7_Keiona/3.webp"
+ },
+ "works/graphic-design/7_Keiona/4.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/7_Keiona/4.webp",
+  "f": "works/_f/graphic-design/7_Keiona/4.webp"
+ },
+ "works/graphic-design/8_kb/1.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/8_kb/1.webp",
+  "f": "works/_f/graphic-design/8_kb/1.webp"
+ },
+ "works/graphic-design/8_kb/2.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/8_kb/2.webp",
+  "f": "works/_f/graphic-design/8_kb/2.webp"
+ },
+ "works/graphic-design/9_pmc/1.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/9_pmc/1.webp",
+  "f": "works/_f/graphic-design/9_pmc/1.webp"
+ },
+ "works/graphic-design/9_pmc/2.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/9_pmc/2.webp",
+  "f": "works/_f/graphic-design/9_pmc/2.webp"
+ },
+ "works/graphic-design/9_pmc/3.jpg": {
+  "r": 1,
+  "t": "works/_t/graphic-design/9_pmc/3.webp",
+  "f": "works/_f/graphic-design/9_pmc/3.webp"
+ },
+ "works/ui-ux/All in one/1.jpg": {
+  "r": 1.2706,
+  "t": "works/_t/ui-ux/All in one/1.webp",
+  "f": "works/_f/ui-ux/All in one/1.webp"
+ },
+ "works/ui-ux/All in one/2.jpg": {
+  "r": 4.1921,
+  "t": "works/_t/ui-ux/All in one/2.webp",
+  "f": "works/_f/ui-ux/All in one/2.webp"
+ },
+ "works/ui-ux/All in one/3.jpg": {
+  "r": 2.2562,
+  "t": "works/_t/ui-ux/All in one/3.webp",
+  "f": "works/_f/ui-ux/All in one/3.webp"
+ },
+ "works/ui-ux/All in one/4.jpg": {
+  "r": 6.4865,
+  "t": "works/_t/ui-ux/All in one/4.webp",
+  "f": "works/_f/ui-ux/All in one/4.webp"
+ },
+ "works/ui-ux/All in one/5.jpg": {
+  "r": 0.3362,
+  "t": "works/_t/ui-ux/All in one/5.webp",
+  "f": "works/_f/ui-ux/All in one/5.webp"
+ },
+ "works/ui-ux/All in one/6.jpg": {
+  "r": 6.4865,
+  "t": "works/_t/ui-ux/All in one/6.webp",
+  "f": "works/_f/ui-ux/All in one/6.webp"
+ },
+ "works/ui-ux/All in one/7.jpg": {
+  "r": 2.2884,
+  "t": "works/_t/ui-ux/All in one/7.webp",
+  "f": "works/_f/ui-ux/All in one/7.webp"
+ },
+ "works/ui-ux/All in one/8.jpg": {
+  "r": 1,
+  "t": "works/_t/ui-ux/All in one/8.webp"
+ },
+ "works/ui-ux/All in one/9.jpg": {
+  "r": 1.7778,
+  "t": "works/_t/ui-ux/All in one/9.webp",
+  "f": "works/_f/ui-ux/All in one/9.webp"
+ },
+ "works/ui-ux/Bitspay/1.jpg": {
+  "r": 1.2706,
+  "t": "works/_t/ui-ux/Bitspay/1.webp",
+  "f": "works/_f/ui-ux/Bitspay/1.webp"
+ },
+ "works/ui-ux/Bitspay/2.jpg": {
+  "r": 1.7778,
+  "t": "works/_t/ui-ux/Bitspay/2.webp",
+  "f": "works/_f/ui-ux/Bitspay/2.webp"
+ },
+ "works/ui-ux/Bitspay/3.jpg": {
+  "r": 0.2525,
+  "t": "works/_t/ui-ux/Bitspay/3.webp",
+  "f": "works/_f/ui-ux/Bitspay/3.webp"
+ },
+ "works/ui-ux/ChatBucket/1.jpg": {
+  "r": 1.2706,
+  "t": "works/_t/ui-ux/ChatBucket/1.webp",
+  "f": "works/_f/ui-ux/ChatBucket/1.webp"
+ },
+ "works/ui-ux/ChatBucket/10.jpg": {
+  "r": 1.8515,
+  "t": "works/_t/ui-ux/ChatBucket/10.webp",
+  "f": "works/_f/ui-ux/ChatBucket/10.webp"
+ },
+ "works/ui-ux/ChatBucket/11.jpg": {
+  "r": 1.8515,
+  "t": "works/_t/ui-ux/ChatBucket/11.webp",
+  "f": "works/_f/ui-ux/ChatBucket/11.webp"
+ },
+ "works/ui-ux/ChatBucket/2.jpg": {
+  "r": 1.7778,
+  "t": "works/_t/ui-ux/ChatBucket/2.webp",
+  "f": "works/_f/ui-ux/ChatBucket/2.webp"
+ },
+ "works/ui-ux/ChatBucket/3.jpg": {
+  "r": 0.2708,
+  "t": "works/_t/ui-ux/ChatBucket/3.webp",
+  "f": "works/_f/ui-ux/ChatBucket/3.webp"
+ },
+ "works/ui-ux/ChatBucket/4.jpg": {
+  "r": 0.4301,
+  "t": "works/_t/ui-ux/ChatBucket/4.webp",
+  "f": "works/_f/ui-ux/ChatBucket/4.webp"
+ },
+ "works/ui-ux/ChatBucket/5.jpg": {
+  "r": 1.8515,
+  "t": "works/_t/ui-ux/ChatBucket/5.webp",
+  "f": "works/_f/ui-ux/ChatBucket/5.webp"
+ },
+ "works/ui-ux/ChatBucket/6.jpg": {
+  "r": 1.8515,
+  "t": "works/_t/ui-ux/ChatBucket/6.webp",
+  "f": "works/_f/ui-ux/ChatBucket/6.webp"
+ },
+ "works/ui-ux/ChatBucket/7.jpg": {
+  "r": 1.8515,
+  "t": "works/_t/ui-ux/ChatBucket/7.webp",
+  "f": "works/_f/ui-ux/ChatBucket/7.webp"
+ },
+ "works/ui-ux/ChatBucket/8.jpg": {
+  "r": 1.8515,
+  "t": "works/_t/ui-ux/ChatBucket/8.webp",
+  "f": "works/_f/ui-ux/ChatBucket/8.webp"
+ },
+ "works/ui-ux/ChatBucket/9.jpg": {
+  "r": 1.8515,
+  "t": "works/_t/ui-ux/ChatBucket/9.webp",
+  "f": "works/_f/ui-ux/ChatBucket/9.webp"
+ },
+ "works/ui-ux/Coin Magazine/1.jpg": {
+  "r": 1.9029,
+  "t": "works/_t/ui-ux/Coin Magazine/1.webp",
+  "f": "works/_f/ui-ux/Coin Magazine/1.webp"
+ },
+ "works/ui-ux/Coin Magazine/2.jpg": {
+  "r": 1.7778,
+  "t": "works/_t/ui-ux/Coin Magazine/2.webp",
+  "f": "works/_f/ui-ux/Coin Magazine/2.webp"
+ },
+ "works/ui-ux/Coin Magazine/3.jpg": {
+  "r": 0.5165,
+  "t": "works/_t/ui-ux/Coin Magazine/3.webp",
+  "f": "works/_f/ui-ux/Coin Magazine/3.webp"
+ },
+ "works/ui-ux/Coin Magazine/4.jpg": {
+  "r": 0.3109,
+  "t": "works/_t/ui-ux/Coin Magazine/4.webp",
+  "f": "works/_f/ui-ux/Coin Magazine/4.webp"
+ },
+ "works/ui-ux/Coin Magazine/5.jpg": {
+  "r": 0.2364,
+  "t": "works/_t/ui-ux/Coin Magazine/5.webp",
+  "f": "works/_f/ui-ux/Coin Magazine/5.webp"
+ },
+ "works/ui-ux/Coin Magazine/6.jpg": {
+  "r": 0.2891,
+  "t": "works/_t/ui-ux/Coin Magazine/6.webp",
+  "f": "works/_f/ui-ux/Coin Magazine/6.webp"
+ },
+ "works/ui-ux/Crypto case study/1.jpg": {
+  "r": 0.1934,
+  "t": "works/_t/ui-ux/Crypto case study/1.webp",
+  "f": "works/_f/ui-ux/Crypto case study/1.webp"
+ },
+ "works/ui-ux/Crypto case study/2.jpg": {
+  "r": 0.2041,
+  "t": "works/_t/ui-ux/Crypto case study/2.webp",
+  "f": "works/_f/ui-ux/Crypto case study/2.webp"
+ },
+ "works/ui-ux/Crypto case study/3.jpg": {
+  "r": 0.2421,
+  "t": "works/_t/ui-ux/Crypto case study/3.webp",
+  "f": "works/_f/ui-ux/Crypto case study/3.webp"
+ },
+ "works/ui-ux/IndoEx/1.jpg": {
+  "r": 1.2706,
+  "t": "works/_t/ui-ux/IndoEx/1.webp",
+  "f": "works/_f/ui-ux/IndoEx/1.webp"
+ },
+ "works/ui-ux/IndoEx/2.jpg": {
+  "r": 1.7778,
+  "t": "works/_t/ui-ux/IndoEx/2.webp",
+  "f": "works/_f/ui-ux/IndoEx/2.webp"
+ },
+ "works/ui-ux/IndoEx/3.jpg": {
+  "r": 0.3078,
+  "t": "works/_t/ui-ux/IndoEx/3.webp",
+  "f": "works/_f/ui-ux/IndoEx/3.webp"
+ },
+ "works/ui-ux/IndoEx/4.jpg": {
+  "r": 0.2715,
+  "t": "works/_t/ui-ux/IndoEx/4.webp",
+  "f": "works/_f/ui-ux/IndoEx/4.webp"
+ },
+ "works/ui-ux/IndoEx/5.jpg": {
+  "r": 0.3818,
+  "t": "works/_t/ui-ux/IndoEx/5.webp",
+  "f": "works/_f/ui-ux/IndoEx/5.webp"
+ },
+ "works/ui-ux/IndoEx/6.jpg": {
+  "r": 0.3463,
+  "t": "works/_t/ui-ux/IndoEx/6.webp",
+  "f": "works/_f/ui-ux/IndoEx/6.webp"
+ },
+ "works/ui-ux/IndoEx/7.jpg": {
+  "r": 2.2588,
+  "t": "works/_t/ui-ux/IndoEx/7.webp",
+  "f": "works/_f/ui-ux/IndoEx/7.webp"
+ },
+ "works/ui-ux/IndoEx/8.jpg": {
+  "r": 0.3229,
+  "t": "works/_t/ui-ux/IndoEx/8.webp",
+  "f": "works/_f/ui-ux/IndoEx/8.webp"
+ },
+ "works/ui-ux/Meme Scan/1.jpg": {
+  "r": 1.7778,
+  "t": "works/_t/ui-ux/Meme Scan/1.webp",
+  "f": "works/_f/ui-ux/Meme Scan/1.webp"
+ },
+ "works/ui-ux/Meme Scan/2.jpg": {
+  "r": 1.2706,
+  "t": "works/_t/ui-ux/Meme Scan/2.webp",
+  "f": "works/_f/ui-ux/Meme Scan/2.webp"
+ },
+ "works/ui-ux/Meme Scan/3.png": {
+  "r": 0.2602,
+  "t": "works/_t/ui-ux/Meme Scan/3.webp",
+  "f": "works/_f/ui-ux/Meme Scan/3.webp"
+ },
+ "works/ui-ux/Mini Panda/1.jpg": {
+  "r": 1.7778,
+  "t": "works/_t/ui-ux/Mini Panda/1.webp",
+  "f": "works/_f/ui-ux/Mini Panda/1.webp"
+ },
+ "works/ui-ux/Mini Panda/2.jpg": {
+  "r": 1.2706,
+  "t": "works/_t/ui-ux/Mini Panda/2.webp",
+  "f": "works/_f/ui-ux/Mini Panda/2.webp"
+ },
+ "works/ui-ux/Mini Panda/3.jpg": {
+  "r": 1.7778,
+  "t": "works/_t/ui-ux/Mini Panda/3.webp",
+  "f": "works/_f/ui-ux/Mini Panda/3.webp"
+ },
+ "works/ui-ux/Mini Panda/4.jpg": {
+  "r": 0.361,
+  "t": "works/_t/ui-ux/Mini Panda/4.webp",
+  "f": "works/_f/ui-ux/Mini Panda/4.webp"
+ },
+ "works/ui-ux/Paycio Merchant/1.jpg": {
+  "r": 1.2075,
+  "t": "works/_t/ui-ux/Paycio Merchant/1.webp",
+  "f": "works/_f/ui-ux/Paycio Merchant/1.webp"
+ },
+ "works/ui-ux/Paycio Merchant/2.jpg": {
+  "r": 0.4566,
+  "t": "works/_t/ui-ux/Paycio Merchant/2.webp",
+  "f": "works/_f/ui-ux/Paycio Merchant/2.webp"
+ },
+ "works/ui-ux/Paycio/1.jpg": {
+  "r": 1.2706,
+  "t": "works/_t/ui-ux/Paycio/1.webp",
+  "f": "works/_f/ui-ux/Paycio/1.webp"
+ },
+ "works/ui-ux/Paycio/2.jpg": {
+  "r": 1.7778,
+  "t": "works/_t/ui-ux/Paycio/2.webp",
+  "f": "works/_f/ui-ux/Paycio/2.webp"
+ },
+ "works/ui-ux/Paycio/3.jpg": {
+  "r": 0.2663,
+  "t": "works/_t/ui-ux/Paycio/3.webp",
+  "f": "works/_f/ui-ux/Paycio/3.webp"
+ },
+ "works/ui-ux/Paycio/4.jpg": {
+  "r": 0.2388,
+  "t": "works/_t/ui-ux/Paycio/4.webp",
+  "f": "works/_f/ui-ux/Paycio/4.webp"
+ },
+ "works/ui-ux/Paycio/5.jpg": {
+  "r": 0.2098,
+  "t": "works/_t/ui-ux/Paycio/5.webp",
+  "f": "works/_f/ui-ux/Paycio/5.webp"
+ },
+ "works/ui-ux/Paycio/6.jpg": {
+  "r": 0.2917,
+  "t": "works/_t/ui-ux/Paycio/6.webp",
+  "f": "works/_f/ui-ux/Paycio/6.webp"
+ },
+ "works/ui-ux/Paycio/7.jpg": {
+  "r": 0.244,
+  "t": "works/_t/ui-ux/Paycio/7.webp",
+  "f": "works/_f/ui-ux/Paycio/7.webp"
+ },
+ "works/ui-ux/Paytap/1.jpg": {
+  "r": 1.7778,
+  "t": "works/_t/ui-ux/Paytap/1.webp",
+  "f": "works/_f/ui-ux/Paytap/1.webp"
+ },
+ "works/ui-ux/Paytap/2.jpg": {
+  "r": 1.2706,
+  "t": "works/_t/ui-ux/Paytap/2.webp",
+  "f": "works/_f/ui-ux/Paytap/2.webp"
+ },
+ "works/ui-ux/Paytap/3.jpg": {
+  "r": 0.4075,
+  "t": "works/_t/ui-ux/Paytap/3.webp",
+  "f": "works/_f/ui-ux/Paytap/3.webp"
+ },
+ "works/ui-ux/Sloth/1.jpg": {
+  "r": 1.2706,
+  "t": "works/_t/ui-ux/Sloth/1.webp",
+  "f": "works/_f/ui-ux/Sloth/1.webp"
+ },
+ "works/ui-ux/Sloth/2.jpg": {
+  "r": 1.5,
+  "t": "works/_t/ui-ux/Sloth/2.webp",
+  "f": "works/_f/ui-ux/Sloth/2.webp"
+ },
+ "works/ui-ux/Sloth/3.jpg": {
+  "r": 0.5359,
+  "t": "works/_t/ui-ux/Sloth/3.webp",
+  "f": "works/_f/ui-ux/Sloth/3.webp"
+ },
+ "works/ui-ux/Sloth/4.jpg": {
+  "r": 1.8462,
+  "t": "works/_t/ui-ux/Sloth/4.webp",
+  "f": "works/_f/ui-ux/Sloth/4.webp"
+ },
+ "works/ui-ux/Sloth/5.png": {
+  "r": 1.7778,
+  "t": "works/_t/ui-ux/Sloth/5.webp",
+  "f": "works/_f/ui-ux/Sloth/5.webp"
+ },
+ "works/web-development/JB Studio/1.jpg": {
+  "r": 1.8603,
+  "t": "works/_t/web-development/JB Studio/1.webp",
+  "f": "works/_f/web-development/JB Studio/1.webp"
+ },
+ "works/web-development/JB Studio/2.png": {
+  "r": 1.8492,
+  "t": "works/_t/web-development/JB Studio/2.webp",
+  "f": "works/_f/web-development/JB Studio/2.webp"
+ },
+ "works/web-development/Nexa/1.jpg": {
+  "r": 1.8603,
+  "t": "works/_t/web-development/Nexa/1.webp",
+  "f": "works/_f/web-development/Nexa/1.webp"
+ },
+ "works/web-development/Nexa/2.png": {
+  "r": 1.9892,
+  "t": "works/_t/web-development/Nexa/2.webp",
+  "f": "works/_f/web-development/Nexa/2.webp"
+ },
+ "works/web-development/Personal site/1.jpg": {
+  "r": 1.8603,
+  "t": "works/_t/web-development/Personal site/1.webp"
+ },
+ "works/web-development/Personal site/2.png": {
+  "r": 1.987,
+  "t": "works/_t/web-development/Personal site/2.webp",
+  "f": "works/_f/web-development/Personal site/2.webp"
+ },
+ "works/workflow-automation/Fintrixx/1.jpg": {
+  "r": 2.0426,
+  "t": "works/_t/workflow-automation/Fintrixx/1.webp",
+  "f": "works/_f/workflow-automation/Fintrixx/1.webp"
+ },
+ "works/workflow-automation/Fintrixx/2.jpg": {
+  "r": 2.1744,
+  "t": "works/_t/workflow-automation/Fintrixx/2.webp",
+  "f": "works/_f/workflow-automation/Fintrixx/2.webp"
+ },
+ "works/workflow-automation/Fintrixx/3.jpg": {
+  "r": 0.9293,
+  "t": "works/_t/workflow-automation/Fintrixx/3.webp",
+  "f": "works/_f/workflow-automation/Fintrixx/3.webp"
+ },
+ "works/workflow-automation/QRL/1.jpg": {
+  "r": 1.8268,
+  "t": "works/_t/workflow-automation/QRL/1.webp",
+  "f": "works/_f/workflow-automation/QRL/1.webp"
+ },
+ "works/workflow-automation/QRL/2.jpg": {
+  "r": 1.9238,
+  "t": "works/_t/workflow-automation/QRL/2.webp",
+  "f": "works/_f/workflow-automation/QRL/2.webp"
+ },
+ "works/workflow-automation/QRL/3.jpg": {
+  "r": 1.8972,
+  "t": "works/_t/workflow-automation/QRL/3.webp",
+  "f": "works/_f/workflow-automation/QRL/3.webp"
+ },
+ "works/workflow-automation/Sathee/1.jpg": {
+  "r": 1.8268,
+  "t": "works/_t/workflow-automation/Sathee/1.webp",
+  "f": "works/_f/workflow-automation/Sathee/1.webp"
+ },
+ "works/workflow-automation/Sathee/2.jpg": {
+  "r": 2.1744,
+  "t": "works/_t/workflow-automation/Sathee/2.webp",
+  "f": "works/_f/workflow-automation/Sathee/2.webp"
+ },
+ "works/workflow-automation/Sathee/3.jpg": {
+  "r": 0.8955,
+  "t": "works/_t/workflow-automation/Sathee/3.webp",
+  "f": "works/_f/workflow-automation/Sathee/3.webp"
+ },
+ "works/workflow-automation/Spendli/1.jpg": {
+  "r": 1.8879,
+  "t": "works/_t/workflow-automation/Spendli/1.webp",
+  "f": "works/_f/workflow-automation/Spendli/1.webp"
+ },
+ "works/workflow-automation/Spendli/2.jpg": {
+  "r": 2.1744,
+  "t": "works/_t/workflow-automation/Spendli/2.webp",
+  "f": "works/_f/workflow-automation/Spendli/2.webp"
+ },
+ "works/workflow-automation/Spendli/3.jpg": {
+  "r": 0.8003,
+  "t": "works/_t/workflow-automation/Spendli/3.webp",
+  "f": "works/_f/workflow-automation/Spendli/3.webp"
+ }
+}
